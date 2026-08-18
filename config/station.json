@@ -1,0 +1,106 @@
+{
+  "station_name": "HorizonSDR",
+  "station_location": "Local",
+  "default_freq": 14074000,
+  "default_mode": "USB",
+  "bands": [
+    {
+      "name": "160m",
+      "freq": 1900000,
+      "start_hz": 1800000,
+      "end_hz": 2000000,
+      "mode": "LSB"
+    },
+    {
+      "name": "80m",
+      "freq": 3573000,
+      "start_hz": 3500000,
+      "end_hz": 4000000,
+      "mode": "LSB"
+    },
+    {
+      "name": "40m",
+      "freq": 7074000,
+      "start_hz": 7000000,
+      "end_hz": 7300000,
+      "mode": "LSB"
+    },
+    {
+      "name": "30m",
+      "freq": 10136000,
+      "start_hz": 10100000,
+      "end_hz": 10150000,
+      "mode": "USB"
+    },
+    {
+      "name": "20m",
+      "freq": 14074000,
+      "start_hz": 14000000,
+      "end_hz": 14350000,
+      "mode": "USB"
+    },
+    {
+      "name": "17m",
+      "freq": 18100000,
+      "start_hz": 18068000,
+      "end_hz": 18168000,
+      "mode": "USB"
+    },
+    {
+      "name": "15m",
+      "freq": 21074000,
+      "start_hz": 21000000,
+      "end_hz": 21450000,
+      "mode": "USB"
+    },
+    {
+      "name": "12m",
+      "freq": 24915000,
+      "start_hz": 24890000,
+      "end_hz": 24990000,
+      "mode": "USB"
+    },
+    {
+      "name": "10m",
+      "freq": 28074000,
+      "start_hz": 28000000,
+      "end_hz": 29700000,
+      "mode": "USB"
+    },
+    {
+      "name": "6m",
+      "freq": 50313000,
+      "start_hz": 50000000,
+      "end_hz": 54000000,
+      "mode": "USB"
+    },
+    {
+      "name": "2m",
+      "freq": 144200000,
+      "start_hz": 144000000,
+      "end_hz": 148000000,
+      "mode": "USB"
+    },
+    {
+      "name": "70cm",
+      "freq": 432100000,
+      "start_hz": 420000000,
+      "end_hz": 450000000,
+      "mode": "USB"
+    },
+    {
+      "name": "WWV 10",
+      "freq": 10000000,
+      "start_hz": 9995000,
+      "end_hz": 10005000,
+      "mode": "AM"
+    },
+    {
+      "name": "BBC 9410",
+      "freq": 9410000,
+      "start_hz": 9405000,
+      "end_hz": 9415000,
+      "mode": "AM"
+    }
+  ]
+}

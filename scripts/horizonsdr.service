@@ -1,0 +1,18 @@
+[Unit]
+Description=HorizonSDR Web Receiver
+After=network.target sdrplay.service
+Wants=sdrplay.service
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/SDR-WebServer/backend
+Environment=SDR_SOURCE=soapy
+Environment=SOAPY_ARGS=driver=sdrplay
+Environment=PATH=/home/pi/SDR-WebServer/backend/.venv/bin:/usr/bin
+ExecStart=/home/pi/SDR-WebServer/backend/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

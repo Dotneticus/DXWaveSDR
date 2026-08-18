@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+node_modules/
+frontend/dist/
+recordings/
+*.wav
+.DS_Store
+.idea/
+.vscode/
+*.log
