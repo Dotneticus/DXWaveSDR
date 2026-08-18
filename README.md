@@ -1,4 +1,4 @@
-# HorizonSDR
+# DXWaveSDR
 
 Modern web-controlled SDR for the **SDRplay RSP1B** on a Raspberry Pi. Visitors tune, listen, decode digital modes, and save recordings from any browser.
 
@@ -74,7 +74,7 @@ cd frontend && npm install && npm run build
 # uvicorn with static mount (already enabled in production mode)
 ```
 
-Optional systemd unit: `scripts/horizonsdr.service`.
+Optional systemd unit: `scripts/dxwavesdr.service`.
 
 ## Station config (bands & frequency ranges)
 
@@ -82,7 +82,7 @@ Edit [`config/station.json`](config/station.json) to choose what visitors can us
 
 ```json
 {
-  "station_name": "HorizonSDR",
+  "station_name": "DXWaveSDR",
   "station_location": "Local",
   "default_freq": 14074000,
   "default_mode": "USB",

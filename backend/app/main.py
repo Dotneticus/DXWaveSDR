@@ -1,4 +1,4 @@
-"""HorizonSDR FastAPI application."""
+"""DXWaveSDR FastAPI application."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ from app.config import settings
 from app.radio import radio
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
-log = logging.getLogger("horizonsdr")
+log = logging.getLogger("dxwavesdr")
 
 
 @asynccontextmanager
@@ -23,12 +23,12 @@ async def lifespan(app: FastAPI):
     import asyncio
 
     radio.start(asyncio.get_running_loop())
-    log.info("HorizonSDR online — source=%s", settings.sdr_source)
+    log.info("DXWaveSDR online — source=%s", settings.sdr_source)
     yield
     radio.stop()
 
 
-app = FastAPI(title="HorizonSDR", version="1.0.0", lifespan=lifespan)
+app = FastAPI(title="DXWaveSDR", version="1.0.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],

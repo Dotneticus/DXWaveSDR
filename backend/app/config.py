@@ -21,7 +21,7 @@ class Settings(BaseSettings):
     static_dir: Path = Path(__file__).resolve().parents[2] / "frontend" / "dist"
     station_config: Path = Path(__file__).resolve().parents[2] / "config" / "station.json"
     decoder_ft8_engine: str = "builtin"  # builtin | wsjtx
-    station_name: str = "HorizonSDR"
+    station_name: str = "DXWaveSDR"
     station_location: str = "Local"
 
 

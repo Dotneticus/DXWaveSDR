@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# HorizonSDR Raspberry Pi setup (after SDRplay API is installed from sdrplay.com)
+# DXWaveSDR Raspberry Pi setup (after SDRplay API is installed from sdrplay.com)
 set -euo pipefail
 
 echo "==> System packages"

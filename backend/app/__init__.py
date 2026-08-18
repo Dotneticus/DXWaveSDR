@@ -1,1 +1,1 @@
-"""HorizonSDR backend."""
+"""DXWaveSDR backend."""

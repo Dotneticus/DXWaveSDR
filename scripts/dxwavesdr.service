@@ -1,5 +1,5 @@
 [Unit]
-Description=HorizonSDR Web Receiver
+Description=DXWaveSDR Web Receiver
 After=network.target sdrplay.service
 Wants=sdrplay.service
 

@@ -1,5 +1,5 @@
 {
-  "station_name": "HorizonSDR",
+  "station_name": "DXWaveSDR",
   "station_location": "Local",
   "default_freq": 14074000,
   "default_mode": "USB",

@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from "react";
 
 export type Theme = "dark" | "light";
 
-const STORAGE_KEY = "horizonsdr-theme";
+const STORAGE_KEY = "dxwavesdr-theme";
 
 function readTheme(): Theme {
   const saved = localStorage.getItem(STORAGE_KEY);

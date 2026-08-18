@@ -36,10 +36,10 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <h1>
-            Horizon<span>SDR</span>
+            DXWave<span>SDR</span>
           </h1>
           <p>
-            {state?.station ?? "HorizonSDR"} · {state?.location ?? "Local"} · RSP1B web receiver
+            {state?.station ?? "DXWaveSDR"} · {state?.location ?? "Local"} · RSP1B web receiver
           </p>
         </div>
         <div className="status-pills">
@@ -223,7 +223,7 @@ export default function App() {
       </section>
 
       <footer className="footer">
-        HorizonSDR · click anywhere to enable audio · SDRplay RSP1B on Raspberry Pi
+        DXWaveSDR · click anywhere to enable audio · SDRplay RSP1B on Raspberry Pi
       </footer>
     </div>
   );
